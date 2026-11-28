@@ -551,6 +551,7 @@ Technical skills get you the interview. Soft skills get you hired and promoted.
 - **InfoSec Jobs (infosec-jobs.com)** — Specialized cyber job board
 - **SANS Job Board** — Community postings
 - **Remote.co / We Work Remotely** — Remote-friendly security roles
+- **[Jobs mentioning Security+](https://trackacert.io/job-market/us?certs=security-plus)** — Compare US job ads to see when employers require Security+ or accept it alongside other certifications.
 
 ### Networking
 - **Twitter/X / Infosec.exchange (Mastodon)** — Active security community online
